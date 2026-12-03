@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO หลัก -->
+  <title>หมูอ้วนพากิน มมส | รวมร้านเด็ด มมส งบเด็กหอ ขามเรียง ท่าขอนยาง</title>
+  <meta name="description" content="หมูอ้วนพากิน มมส แหล่งรวมร้านเด็ด มมส งบเด็กหอ คัดร้านอร่อยคุ้มย่านขามเรียง ท่าขอนยาง หน้าป้าย มมส ทั้งอาหารตามสั่ง ก๋วยเตี๋ยว สเต็ก สปาเก็ตตี้ บุฟเฟต์ และร้านสั่งออนไลน์กินที่หอ รีวิวจริงจากนิสิต มมส">
+  <meta name="keywords" content="หมูอ้วนพากิน มมส, รวมร้านเด็ด มมส งบเด็กหอ, ร้านอาหาร มมส, ของกิน มมส, ร้านเด็ด ขามเรียง, ร้านเด็ด ท่าขอนยาง, สั่งอาหารออนไลน์ มมส">
+  <meta name="robots" content="index, follow"> <link rel="canonical" href="https://moouuanmsu.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="หมูอ้วนพากิน มมส — รวมร้านเด็ด มมส งบเด็กหอ">
+  <meta property="og:description" content="ลายแทงของกินอร่อยคุ้มรอบ มมส. แยกหมวดชัดเจน ทั้งตามสั่ง ก๋วยเตี๋ยว สเต็ก สปาเก็ตตี้ ปิ้งย่าง และร้านสั่งออนไลน์กินที่หอ">
+  <meta property="og:image" content="images/banner.jpg">
+
+  <!-- ฟอนต์ภาษาไทย -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Prompt:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css"> <link rel="stylesheet" href="intro.css">
+
+  <!-- Schema SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "หมูอ้วนพากิน มมส",
+    "alternateName": "รวมร้านเด็ด มมส งบเด็กหอ",
+    "description": "แหล่งรวมร้านเด็ด มมส งบเด็กหอ รีวิวจริงจากแก๊งหมูอ้วน ย่านขามเรียง ท่าขอนยาง และหน้ามหาวิทยาลัยมหาสารคาม"
+  }
+  </script>
+</head>
+<body> <!-- ===== หน้าเปิดตัว CINEMATIC 3D INTRO (รองรับทั้ง WebGL 3D และคลิป images/intro.mp4) ===== -->
+  <section id="cinematicIntro" class="cinematic-intro" aria-label="คลิปเปิดตัว หมูอ้วนพากิน มมส">
+    <canvas id="introWebGLCanvas" class="intro-webgl-canvas" aria-hidden="true"></canvas>
+
+    <video id="introVideo" class="intro-video" autoplay muted loop playsinline preload="auto">
+      <source src="images/intro.mp4" type="video/mp4">
+    </video>
+
+    <div class="intro-scrim" aria-hidden="true"></div>
+
+    <div class="intro-topbar">
+      <div class="intro-brand">
+        <span class="intro-brand-mark">🐷</span>
+        <span>หมูอ้วนพากิน มมส</span>
+      </div>
+      <span class="intro-edition-tag">MAHASARAKHAM UNIVERSITY • MSU FOOD GUIDE</span>
+      <div class="intro-top-actions">
+        <button id="introSoundBtn" class="intro-ghost-btn" style="display:none;">🔇 เปิดเสียง</button>
+        <button id="introSkipBtn" class="intro-ghost-btn">ข้าม Intro ✕</button>
+      </div>
+    </div>
+
+    <div class="intro-content-wrap">
+      <div class="intro-copy">
+        <!-- ป้ายสื่อถึง มมส ด้วยสีเหลือง-เทาประจำมหาวิทยาลัย -->
+        <div class="intro-msu-badge">
+          <span class="msu-colors" aria-hidden="true">
+            <span class="dot-yellow"></span>
+            <span class="dot-gray"></span>
+          </span>
+          <span>มหาวิทยาลัยมหาสารคาม • MSU</span>
+        </div>
+
+        <!-- หัวข้อหลักใหญ่ชัด: หมูอ้วนพากิน มมส -->
+        <div class="intro-brand-hero">
+          หมูอ้วนพากิน <span class="intro-msu-tag">มมส</span>
+        </div>
+
+        <!-- หัวข้อรองใหญ่เด่น: รวมร้านเด็ด มมส งบเด็กหอ -->
+        <div class="intro-subtitle-hero">
+          <span class="intro-highlight-bar">รวมร้านเด็ด มมส งบเด็กหอ</span>
+        </div>
+
+        <!-- ป้ายโซนรอบมอ สื่อถึงเด็ก มมส ทันที -->
+        <div class="intro-zone-pills">
+          <span class="zone-pill">📍 ขามเรียง</span>
+          <span class="zone-pill">📍 ท่าขอนยาง</span>
+          <span class="zone-pill">📍 หน้าป้าย มมส.</span>
+          <span class="zone-pill zone-pill-price">💸 เริ่ม 20.-</span>
+        </div>
+
+        <p class="intro-sub">
+          ลายแทงของกิน <strong>20 ร้านอร่อยคุ้มรอบ ม.ใหม่</strong> รีวิวจริงจากแก๊งนิสิต มมส.
+          ครบทั้งตามสั่ง ก๋วยเตี๋ยว สเต็ก สปาเก็ตตี้ ปิ้งย่าง และร้านสั่งกินที่หอ
+        </p>
+
+        <div class="intro-btn-group">
+          <button id="introEnterSiteBtn" class="intro-btn-enter">เข้าชมหน้าเว็บ →</button>
+          <button id="introGoMenuBtn" class="intro-btn-menu">🍜 ไปหน้าเมนูอาหาร</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="intro-bottombar">
+      <div class="intro-timeline" aria-hidden="true">
+        <span class="tl-step active"><span class="tl-bar"></span>01 ขามเรียง</span>
+        <span class="tl-step"><span class="tl-bar"></span>02 ท่าขอนยาง</span>
+        <span class="tl-step"><span class="tl-bar"></span>03 หน้าป้าย มมส.</span>
+      </div>
+      <span class="intro-hint">รีวิวจริงจากนิสิต มมส. • กดปุ่มเพื่อเข้าสู่ลายแทงร้านอร่อย</span>
+    </div>
+  </section>
+
+  <!-- แถบวัดระยะการเลื่อนด้านบนสุด -->
+  <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+
+  <!-- ปุ่มลิฟต์เลื่อนโซนด้านขวา (สไตล์ Coffee Collision) -->
+  <aside class="section-elevator" aria-label="เลื่อนข้ามโซน">
+    <button id="elevatorUp" class="elev-arrow" title="ขึ้นโซนก่อนหน้า" aria-label="ขึ้นโซนก่อนหน้า">⌃</button>
+    <div class="elev-dots">
+      <a href="#top" class="elev-dot active" data-sec="top" title="หน้าแรก"></a>
+      <a href="#showcase3d" class="elev-dot" data-sec="showcase3d" title="โชว์เคส 3D"></a>
+      <a href="#manifesto" class="elev-dot" data-sec="manifesto" title="จุดเด่น & ร้านแนะนำ"></a>
+      <a href="#directory" class="elev-dot" data-sec="directory" title="รวมร้านเด็ด 18 ร้าน"></a>
+      <a href="#social" class="elev-dot" data-sec="social" title="ติดตามหมูอ้วน"></a>
+    </div>
+    <button id="elevatorDown" class="elev-arrow" title="ลงโซนถัดไป" aria-label="ลงโซนถัดไป">⌄</button>
+  </aside>
+
+  <!-- ===== แถบเมนูแคปซูลแก้วลอยตัว (Floating Glass Pill Nav) ===== -->
+  <header class="navbar-floating">
+    <div class="nav-capsule">
+      <a href="#top" class="brand-badge" aria-label="หมูอ้วนพากิน มมส">
+        <span class="brand-emoji">🐷</span>
+        <span class="brand-name">หมูอ้วนพากิน มมส</span>
+      </a>
+
+      <nav class="nav-center-links">
+        <a href="#showcase3d" class="nav-link">✨ 3D โชว์เคส</a>
+        <a href="#manifesto" class="nav-link">จุดเด่น</a>
+        <a href="#directory" class="nav-link">รวมร้านเด็ด</a>
+        <a href="#social" class="nav-link">ติดตามเรา</a>
+      </nav>
+
+      <div class="nav-right-actions">
+        <button id="navSavedBtn" class="nav-saved-pill" title="ดูร้านที่คุณกดเซฟไว้">
+          ❤️ <span id="navSavedCount">0</span>
+        </button>
+        <button id="navRandomBtn" class="nav-cta-pill">🎲 สุ่มร้านวันนี้</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== โซนที่ 1: HERO คลื่นของเหลว WebGL + ละอองไฟสีทอง + วงแหวน 3D หมุนรอบการ์ด ===== -->
+  <section id="top" class="hero-editorial">
+    <canvas id="heroLiquidCanvas" class="hero-liquid-canvas" aria-hidden="true"></canvas>
+    <canvas id="heroSparkCanvas" class="hero-spark-canvas" aria-hidden="true"></canvas>
+    <div class="hero-bg-pattern" aria-hidden="true"></div>
+
+    <div class="hero-stage">
+      <!-- ข้อความหัวข้อใหญ่ -->
+      <div class="hero-giant-text">
+        <span class="hero-kicker">
+          <span class="live-pulse-dot"></span>
+          MSU STUDENT FOOD GUIDE • กินจริง รีวิวจริง
+        </span>
+        <h1>
+          <span class="line-1">หมูอ้วนพากิน มมส</span>
+          <span class="line-2">รวมร้านเด็ด มมส งบเด็กหอ</span>
+        </h1>
+      </div>
+
+      <!-- การ์ด 3D ลอยตรงกลาง พร้อมวงแหวน 3 มิติหมุนวนรอบตัว -->
+      <div class="hero-centerpiece-wrap">
+        <!-- วงแหวน 3D หมุนรอบการ์ด -->
+        <div class="hero-orbit-ring" aria-hidden="true">
+          <span class="orbit-node node-1">🍜</span>
+          <span class="orbit-node node-2">🥩</span>
+          <span class="orbit-node node-3">🔥</span>
+          <span class="orbit-node node-4">🍕</span>
+        </div>
+
+        <div class="hero-float-card hero-glass-post" id="heroFloatObj">
+          <div class="card-glare"></div>
+
+          <div class="post-card-head">
+            <div class="post-avatar">🐷</div>
+            <div class="post-author">
+              <strong>moouuan.msu</strong>
+              <span>ขามเรียง • ท่าขอนยาง • หน้า มมส.</span>
+            </div>
+            <span class="post-live-dot">LIVE 3D</span>
+          </div>
+
+          <div class="float-card-inner">
+            <img src="images/banner.jpg" alt="หมูอ้วนพากิน มมส รวมร้านเด็ด มมส งบเด็กหอ"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="float-card-fallback" style="display:none;">
+              <div class="label-stamp">MSU EDITION</div>
+              <div class="label-pig">🐷</div>
+              <div class="label-title">หมูอ้วน<br>พากิน</div>
+              <div class="label-sub">รวมร้านเด็ด มมส งบเด็กหอ</div>
+            </div>
+          </div>
+
+          <div class="post-card-foot">
+            <span>❤️ คัดแล้วว่าคุ้ม</span>
+            <span>#รวมร้านเด็ดมมส</span>
+          </div>
+
+          <div class="float-sticker">เริ่ม 20.- 🔥</div>
+          <div class="float-chip-left">📍 18 ร้านรอบมอ</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- แถบล่างของ Hero -->
+    <div class="hero-bottom-bar">
+      <div class="hero-copy-box">
+        <p>
+          คัดร้านอร่อยคุ้มรอบ <strong>มมส. ขามเรียง ท่าขอนยาง หน้าป้ายมอ</strong>
+          ครบทั้งตามสั่ง ก๋วยเตี๋ยว สเต็ก สปาเก็ตตี้ ปิ้งย่าง และร้าน<strong>สั่งออนไลน์กินที่หอ</strong>
+        </p>
+        <div class="hero-cta-row">
+          <a href="#showcase3d" class="btn-yellow">✨ หมุนดูร้านแบบ 3D ↓</a>
+          <a href="#directory" class="btn-outline-yellow">🍜 ดูรวมร้านทั้งหมด</a>
+          <button id="heroRandomBtn" class="btn-outline-yellow">🎲 สุ่มเมนูวันนี้</button>
+        </div>
+      </div>
+
+      <div class="hero-right-meta">
+        <div class="tonight-badge">
+          <span class="tonight-icon">🔥</span>
+          <div>
+            <strong>อัปเดตล่าสุด มมส.</strong>
+            <small>กด ❤️ เซฟร้านไว้กินกับเพื่อนได้</small>
+          </div>
+        </div>
+        <div class="hero-counter-pill" title="จำนวนร้านทั้งหมดที่รีวิว">
+          <span class="counter-label">ร้านเด็ด</span>
+          <span id="totalShopCount" class="auto-shop-count">19</span> ร้าน
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== โซนที่ 2: 3D CURVED ARC SHOWCASE (วงล้อโค้ง 3 มิติ + หน้าชัดหลังเบลอ) ===== -->
+  <section id="showcase3d" class="showcase-3d-section">
+    <div class="showcase-top-head">
+      <span class="showcase-eyebrow">INTERACTIVE 3D ARCH • ลากซ้าย–ขวา หรือคลิกร้านเพื่อหมุน</span>
+      <h2>หมุนเลือกร้านเด็ดรอบ มมส. แบบ 3D</h2>
+    </div>
+
+    <div class="arc-viewport" id="arcViewport" aria-label="วงล้อร้านอาหาร 3 มิติ">
+      <div class="arc-dome-bg" aria-hidden="true">
+        <svg class="arc-curved-svg" id="arcCurvedSvg" viewBox="0 0 600 600">
+          <defs>
+            <path id="domeTextPath" d="M 300,300 m -235,0 a 235,235 0 1,1 470,0 a 235,235 0 1,1 -470,0" />
+          </defs>
+          <text class="arc-svg-text">
+            <textPath href="#domeTextPath" startOffset="0%">
+              ★ หมูอ้วนพากิน มมส • รวมร้านเด็ด มมส งบเด็กหอ • ขามเรียง • ท่าขอนยาง • หน้าป้าย มมส. •
+            </textPath>
+          </text>
+        </svg>
+        <div class="arc-dome-hint">DRAG OR CLICK TO EXPLORE</div>
+      </div>
+
+      <div class="arc-stage" id="arcStage"></div>
+    </div>
+
+    <div class="arc-controls">
+      <button class="arc-ctrl-btn" id="arcPrevBtn" aria-label="หมุนไปร้านก่อนหน้า">‹ ก่อนหน้า</button>
+      <div class="arc-active-info">
+        <span class="arc-index-badge" id="arcIndexBadge">01 / 18</span>
+        <strong id="arcActiveName">กำลังโหลด...</strong>
+      </div>
+      <button class="arc-ctrl-btn" id="arcNextBtn" aria-label="หมุนไปร้านถัดไป">ถัดไป ›</button>
+    </div>
+  </section>
+
+  <!-- ===== โซนที่ 3: SPLIT-SCREEN น้ำตาลเข้ม + เงาตัวหนังสือ Kinetic Echo vs ชมพูบานเย็น ===== -->
+  <section id="manifesto" class="manifesto-split">
+    <div class="split-left-dark reveal-up">
+      <div class="feature-list">
+        <div class="feature-row">
+          <span class="feature-circle">01</span>
+          <div>
+            <h3>กินจริง รีวิวจริง จากนิสิต มมส.</h3>
+            <p>คัดเฉพาะร้านที่แก๊งหมูอ้วนไปลุยกินเองรอบขามเรียง ท่าขอนยาง และหน้าป้าย มมส.</p>
+          </div>
+        </div>
+        <div class="feature-row">
+          <span class="feature-circle">02</span>
+          <div>
+            <h3>งบเด็กหอ อิ่มคุ้มเริ่มต้น 20.-</h3>
+            <p>กดปุ่มกรองงบไม่เกิน 50 บาทได้ทันที หรือชวนเพื่อนหารบุฟเฟต์ปิ้งย่างสุดคุ้ม</p>
+          </div>
+        </div>
+        <div class="feature-row">
+          <span class="feature-circle">03</span>
+          <div>
+            <h3>แยกหมวดชัด กดเซฟร้านเก็บไว้กินได้</h3>
+            <p>อยากกินสเต็ก ก๋วยเตี๋ยว สปาเก็ตตี้ หรือสั่งกินที่หอ กด ❤️ เซฟเก็บไว้เป็นลิสต์ส่วนตัวได้เลย</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ข้อความ Kinetic Echo ซ้อนชั้นขยับตาม Scroll (สไตล์ No Fillers / No Shortcuts) -->
+      <div class="echo-stack" id="echoStack">
+        <h2 class="manifesto-headline echo-main">
+          กินจริง.<br>
+          ไม่จกตา.<br>
+          งบเด็กหอ.
+        </h2>
+        <div class="manifesto-headline echo-layer echo-1" aria-hidden="true">
+          กินจริง.<br>
+          ไม่จกตา.<br>
+          งบเด็กหอ.
+        </div>
+        <div class="manifesto-headline echo-layer echo-2" aria-hidden="true">
+          กินจริง.<br>
+          ไม่จกตา.<br>
+          งบเด็กหอ.
+        </div>
+      </div>
+    </div>
+
+    <div class="split-right-pink reveal-up">
+      <div class="pink-pattern" aria-hidden="true"></div>
+      <div class="spotlight-card tilt-3d" id="spotlightBox">
+        <div class="card-glare"></div>
+        <span class="spotlight-tag">★ ร้านแนะนำวันนี้</span>
+        <div class="spotlight-media">
+          <img id="spotlightImg" src="" alt="ร้านแนะนำ มมส"
+            onerror="this.style.display='none'; document.getElementById('spotlightEmoji').style.display='flex';">
+          <div id="spotlightEmoji" class="spotlight-fallback">🍜</div>
+        </div>
+        <h3 id="spotlightTitle">กำลังสุ่มร้านเด็ด...</h3>
+        <p id="spotlightMeta">📍 รอบ มมส.</p>
+        <div class="spotlight-actions">
+          <button id="spotlightOpenBtn" class="btn-dark-pill">ดู 3 รูป & พิกัด →</button>
+          <button id="spotlightNextBtn" class="btn-yellow-pill">🎲 สุ่มร้านอื่น</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== โซนที่ 4: รวมร้านเด็ดบนพื้นเหลืองมัสตาร์ด + ระบบเซฟร้าน ❤️ ===== -->
+  <main id="directory" class="directory-yellow">
+    <div class="dir-container">
+      <div class="dir-header reveal-up">
+        <div>
+          <span class="dir-eyebrow">DIRECTORY • รวมร้านเด็ด มมส งบเด็กหอ</span>
+          <h2>ลายแทงของกินรอบ มมส.</h2>
+        </div>
+        <p class="dir-sub">เลือกกดตามหมวดหมู่ที่อยากกิน กด ❤️ เซฟร้านที่เล็งไว้ หรือพิมพ์ค้นหาชื่อร้านและโซนได้ทันที</p>
+      </div>
+
+      <!-- แถบค้นหา + ตัวกรองด่วน -->
+      <div class="controls-bar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="ค้นหาชื่อร้าน เมนู หรือโซน เช่น กะเพรา, สเต็ก, ขามเรียง, ห้องแอร์..." autocomplete="off">
+          <button id="clearSearchBtn" class="clear-btn" title="ล้างคำค้นหา" style="display:none;">✕</button>
+        </div>
+        <div class="quick-filters">
+          <button id="budget50Btn" class="filter-toggle">💸 งบไม่เกิน 50.-</button>
+          <button id="deliveryOnlyBtn" class="filter-toggle">🛵 สั่งกินที่หอเท่านั้น</button>
+          <button id="savedOnlyBtn" class="filter-toggle">❤️ ที่เซฟไว้ (<span id="savedFilterCount">0</span>)</button>
+        </div>
+      </div>
+
+      <!-- ปุ่มเลือกหมวดหมู่ -->
+      <div class="category-bar" id="categoryBar" role="tablist" aria-label="หมวดหมู่ร้านอาหาร"></div>
+
+      <!-- แถบแสดงจำนวนร้านที่พบ -->
+      <div class="result-meta">
+        <span id="resultCountText">กำลังโหลดร้านเด็ด...</span>
+        <button id="resetAllBtn" class="reset-link" style="display:none;">ล้างตัวกรองทั้งหมด ✕</button>
+      </div>
+
+      <!-- ตารางการ์ดร้านอาหาร -->
+      <div class="shop-grid" id="shopGrid"></div>
+    </div>
+  </main>
+
+  <!-- ===== โซนที่ 5: COSMIC FOLLOW HUB ละอองดาวสีทองชวนกดติดตาม (สไตล์ Asme ผสมโทนแบรนด์) ===== -->
+  <section id="social" class="social-cosmic">
+    <canvas id="socialSparkCanvas" class="social-spark-canvas" aria-hidden="true"></canvas>
+
+    <div class="dir-container social-cosmic-inner">
+      <div class="cosmic-head reveal-up">
+        <span class="cosmic-pill">✨ JOIN THE FOODIE SQUAD • หมูอ้วนพากิน มมส</span>
+        <h2>ไม่อยากพลาดร้านลับรอบ มมส.<br><span class="gold-glow-text">กดติดตามแก๊งหมูอ้วนไว้เลย</span></h2>
+        <p>อัปเดตคลิปรีวิวสั้น พาชิมของอร่อยงบเด็กหอ และเปิดรับป้ายยาร้านเด็ดใหม่ๆ ทุกสัปดาห์</p>
+      </div>
+
+      <div class="cosmic-social-grid reveal-up">
+        <a href="https://www.tiktok.com/@moouuan.msu" target="_blank" rel="noopener" class="cosmic-card tilt-3d">
+          <div class="card-glare"></div>
+          <div class="cosmic-card-top">
+            <span class="cosmic-badge badge-tt">TT</span>
+            <span class="cosmic-tag">คลิปสั้นมาไว</span>
+          </div>
+          <h3>TikTok</h3>
+          <p class="cosmic-handle">@moouuan.msu</p>
+          <p class="cosmic-desc">ดูคลิปพากินสั้นๆ & สไลด์รวมร้านเด็ด มมส งบเด็กหอแบบจุใจ</p>
+          <span class="cosmic-cta">ไปกดติดตาม TikTok →</span>
+        </a>
+
+        <a href="https://www.instagram.com/moouuan.msu/" target="_blank" rel="noopener" class="cosmic-card tilt-3d">
+          <div class="card-glare"></div>
+          <div class="cosmic-card-top">
+            <span class="cosmic-badge badge-ig">IG</span>
+            <span class="cosmic-tag">เซฟพิกัดง่าย</span>
+          </div>
+          <h3>Instagram</h3>
+          <p class="cosmic-handle">@moouuan.msu</p>
+          <p class="cosmic-desc">รวมภาพของกินน่าอีทและพิกัดร้านเด็ดรอบขามเรียง–ท่าขอนยาง</p>
+          <span class="cosmic-cta">ไปส่องไอจีเลย →</span>
+        </a>
+
+        <!-- แก้ลิงก์ด้านล่างเป็นลิงก์เพจ Facebook จริงของคุณ -->
+        <a href="https://www.facebook.com/moouuan.msu" target="_blank" rel="noopener" class="cosmic-card tilt-3d">
+          <div class="card-glare"></div>
+          <div class="cosmic-card-top">
+            <span class="cosmic-badge badge-fb">FB</span>
+            <span class="cosmic-tag">รับฝากร้านฟรี</span>
+          </div>
+          <h3>Facebook Page</h3>
+          <p class="cosmic-handle">หมูอ้วนพากิน มมส</p>
+          <p class="cosmic-desc">อัปเดตร้านเปิดใหม่ คอมเมนต์ป้ายยาร้านลับ และเปิดรับฝากร้านรอบมอ</p>
+          <span class="cosmic-cta">ไปกดถูกใจเพจ →</span>
+        </a>
+      </div>
+
+      <!-- แถบชวนแชร์ให้เพื่อน -->
+      <div class="cosmic-share-bar reveal-up">
+        <span>เพื่อนในหอยังคิดไม่ออกว่าจะกินอะไรใช่ไหม? ส่งลายแทงนี้ให้เพื่อนเลย!</span>
+        <button id="shareSiteBtn" class="btn-yellow">📋 ก๊อปลิงก์แชร์ให้เพื่อน</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== โซนที่ 6: เนื้อหาเสริม SEO & Footer ===== -->
+  <footer class="footer-espresso">
+    <div class="dir-container">
+      <div class="footer-seo-grid">
+        <div>
+          <h2 class="footer-brand">หมูอ้วนพากิน มมส</h2>
+          <p class="footer-seo-text">
+            ศูนย์กลาง <strong>รวมร้านเด็ด มมส งบเด็กหอ</strong> สำหรับนิสิตมหาวิทยาลัยมหาสารคาม
+            คัดร้านอร่อยคุ้มย่าน<strong>ขามเรียง</strong> <strong>ท่าขอนยาง</strong> และ<strong>หน้าป้าย มมส.</strong>
+            แยกหมวดครบทั้งอาหารตามสั่ง ก๋วยเตี๋ยว สเต็ก สปาเก็ตตี้ บุฟเฟต์หมูกระทะ และร้าน<strong>สั่งออนไลน์กินที่หอ</strong>
+          </p>
+        </div>
+        <div class="footer-right-note">
+          <a href="#top" class="btn-outline-yellow">กลับขึ้นด้านบน ↑</a>
+        </div>
+      </div>
+      <div class="footer-bottom-line">
+        <span>© 2026 หมูอ้วนพากิน มมส — รวมร้านเด็ด มมส งบเด็กหอ</span>
+        <span>MAHASARAKHAM UNIVERSITY</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ป๊อปอัปแสดงรายละเอียดร้าน + แกลเลอรี 3 รูป -->
+  <div id="shopModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <button id="closeModalBtn" class="modal-close" aria-label="ปิดหน้าต่าง">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- พลุอาหารตอนกดสุ่มร้าน & แจ้งเตือน Toast -->
+  <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+  <div id="toastMsg" class="toast-msg" role="status" aria-live="polite"></div>
+
+  <script src="shops.js"></script>
+  <script src="script.js"></script> <script src="intro.js"></script>
+</body>
+</html>

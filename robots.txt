@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moouuanmsu.com/sitemap.xml
