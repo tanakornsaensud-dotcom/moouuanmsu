@@ -7,7 +7,8 @@ const CATEGORIES = [
   { id: "spaghetti", label: "สปาเก็ตตี้ & พิซซ่า", icon: "🍝" },
   { id: "delivery", label: "สั่งออนไลน์ กินที่หอ", icon: "🛵" },
   { id: "buffet", label: "บุฟเฟต์ & ปิ้งย่าง", icon: "🥘" },
-  { id: "dessert", label: "คาเฟ่ & ของหวาน", icon: "🍰" }
+  { id: "dessert", label: "คาเฟ่ & ของหวาน", icon: "🍰" }, // <-- เติม , ตรงนี้
+  { id: "snack", label: "ของกินเล่น & ลูกชิ้น", icon: "🍢" }
 ];
 
 // ฐานข้อมูลร้านเด็ด มมส งบเด็กหอ (ครบ 18 ร้าน)
