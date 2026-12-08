@@ -314,7 +314,7 @@ const SHOPS = [
     link: "https://maps.app.goo.gl/N6Zf8njD6uPhyTpN7",
     linkLabel: "📍 เปิดพิกัดร้าน"
   },
-  {
+   {
     id: 21,
     name: "ร้านก๋วยเตี๋ยวควันไฟ ท่าขอนยาง",
     categories: ["noodle"],
@@ -327,9 +327,9 @@ const SHOPS = [
     highlight: "น้ำซุปเข้มข้น เครื่องแน่น มีทั้งหมู-เนื้อ",
     description: "ก๋วยเตี๋ยวหมูและเนื้อน้ำตกซุปเข้มข้น เครื่องแน่นทั้งเนื้อเปื่อยและลูกชิ้น เสิร์ฟพร้อมผักสดและกากเจียวถ้วยละ 5 บาท มีเมนูก๋วยจั๊บและเกาเหลาเนื้อด้วย ราคาเริ่มต้น 45 บาท จัมโบ้ 60 บาท",
     link: "https://share.google/RBMQZUYvAP1RXbAWz",
-    linkLabel: "📍 เปิดพิกัด
+    linkLabel: "📍 เปิดพิกัดร้าน"
   },
-    {
+  {
     id: 22,
     name: "ร้านลูกชิ้นทอดแม่องุ่น มมส",
     categories: ["snack"],
@@ -345,4 +345,3 @@ const SHOPS = [
     linkLabel: "📍 เปิดพิกัดร้าน"
   }
 ];
-
