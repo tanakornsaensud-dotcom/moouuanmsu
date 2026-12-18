@@ -343,5 +343,21 @@ const SHOPS = [
     description: "ลูกชิ้นยืนกิน ของดีบุรีรัมย์ 100% น้ำจิ้มสูตรบุรีรัมย์แท้ๆ เริ่มต้นไม้ละ 5 บาท มีบุฟเฟต์ผัก พิกัดตลาดเอ็กซ์โปร มมส (ม.ใหม่) เปิด 15.30–20.30 น. (หยุดทุกวันเสาร์)",
     link: "https://maps.app.goo.gl/JKBxz8jxFKa4Lmnq8?g_st=ic",
     linkLabel: "📍 เปิดพิกัดร้าน"
+  },
+  {
+    id: 23,
+    name: "taisoi French fries",
+    categories: ["dessert", "delivery"],
+    priceText: "กล่องละ 39.-",
+    minPrice: 39,
+    zone: "สั่งออนไลน์ ส่งถึงหอ",
+    isDelivery: true,
+    image: "images/taisoi1.jpg",
+    emoji: "🍟",
+    highlight: "เฟรนช์ฟรายส์ 39 บาท ผสมผง-ซอสได้",
+    description: "เฟรนช์ฟรายส์ไม่มีหน้าร้าน กล่องละ 39 บาท มีทั้งแบบแท่งหยักและแท่งตรง เลือกผงได้ 2 รส (โนริสาหร่าย, วิงซ์แซ่บ) และซอส 3 รส (มะเขือเทศ, พริก, ชีส) ผสมผงหรือซอสได้ ค่าส่ง มมส. ใหม่ 10 บาท / เลยแยกตัว Y 15 บาท",
+    link: "https://www.instagram.com/taisoi.fries?avpt=ZmFjNWQzdjNlZjFp",
+    linkLabel: "📱 สั่งทาง Instagram"
   }
 ];
+
