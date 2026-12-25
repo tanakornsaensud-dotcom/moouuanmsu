@@ -358,6 +358,21 @@ const SHOPS = [
     description: "เฟรนช์ฟรายส์ไม่มีหน้าร้าน กล่องละ 39 บาท มีทั้งแบบแท่งหยักและแท่งตรง เลือกผงได้ 2 รส (โนริสาหร่าย, วิงซ์แซ่บ) และซอส 3 รส (มะเขือเทศ, พริก, ชีส) ผสมผงหรือซอสได้ ค่าส่ง มมส. ใหม่ 10 บาท / เลยแยกตัว Y 15 บาท",
     link: "https://www.instagram.com/taisoi.fries?avpt=ZmFjNWQzdjNlZjFp",
     linkLabel: "📱 สั่งทาง Instagram"
+  },
+  {
+    id: 24,
+    name: "taisoi French fries",
+    categories: ["buffet"],
+    priceText: "เริ่มต้นที่ชุดละ120.-",
+    minPrice: 120,
+    zone: "หน้ามอ",
+    isDelivery: false,
+    image: "images/pakrathoei.jpg",
+    emoji: "🍟",
+    highlight: "หมูกระทะ ป้ากะเทย",
+    description: "เด็ดมากเหมาะกับเด็กหอ งบสบายๆ มียำด้วยน๊าอ้วน",
+    link: "https://maps.app.goo.gl/znm1JCf3tsagk2Ju5",
+    linkLabel: "📍 เปิดพิกัดร้าน"
   }
 ];
 
