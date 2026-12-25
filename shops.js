@@ -361,7 +361,7 @@ const SHOPS = [
   },
   {
     id: 24,
-    name: "taisoi French fries",
+    name: "ป้ากะเทยหมูกระทะ",
     categories: ["buffet"],
     priceText: "เริ่มต้นที่ชุดละ120.-",
     minPrice: 120,
